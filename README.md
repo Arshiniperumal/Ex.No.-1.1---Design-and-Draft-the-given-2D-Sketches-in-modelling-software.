@@ -42,7 +42,9 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
-[Arshini EX 1.1.pdf](https://github.com/user-attachments/files/35735559/Arshini.EX.1.1.pdf)
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 153345" src="https://github.com/user-attachments/assets/f9950790-6e75-41c1-812a-5fb3df567ef4" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 153359" src="https://github.com/user-attachments/assets/736aa6ef-ba9d-4aa0-a33d-74b6d46ee4fd" />
 
 
 
